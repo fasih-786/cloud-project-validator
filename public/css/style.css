@@ -1,0 +1,86 @@
+/* ================= GLOBAL ================= */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #0f172a;
+    color: white;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+    padding: 20px;
+    background: #1e293b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ================= BUTTONS ================= */
+
+.btn {
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    margin: 5px;
+}
+
+.primary {
+    background: #3b82f6;
+    color: white;
+}
+
+.danger {
+    background: #ef4444;
+    color: white;
+}
+
+/* ================= CONTAINER ================= */
+
+.container {
+    padding: 20px;
+}
+
+/* ================= CARDS ================= */
+
+.card {
+    background: #1e293b;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+/* ================= INPUTS ================= */
+
+input, select {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    margin: 5px;
+}
+
+/* ================= LOGIN ================= */
+
+.login-box {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+    margin: 100px auto;
+}
+
+/* ================= UPLOAD ================= */
+
+.upload-box {
+    text-align: center;
+    margin-top: 80px;
+}
+
+/* ================= HEADINGS ================= */
+
+h1, h2 {
+    margin: 0;
+}
